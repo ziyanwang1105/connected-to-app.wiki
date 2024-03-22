@@ -5,3 +5,4 @@ Welcome to the full-stack-project-linkedin-clone wiki!
 [ConnectedTo Demo](https://www.linkedin.com/)
 
 * [[Feature List|Feature List]]
+* [[Schema |Schema]]
