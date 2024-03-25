@@ -37,9 +37,11 @@
 | id          | bigint    | not null, primary key          |
 | author_id   | bigint    | not null, indexed, foreign key |
 | body        | string    | not null                       |
+| job_posting | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * author_id references users
 * index on author_id
 * belongs_to :author
+* job_posting indicate if the posting a job posting or not
