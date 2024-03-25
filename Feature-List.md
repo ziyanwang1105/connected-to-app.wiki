@@ -16,8 +16,9 @@
 * There is a connection button in other user profile page
 ## 5. Posting
 * Logged in user can create and edit regular posting
-* Logged in user can create and edit job posting
+* Logged in user can create and edit their job posting
 * Logged in user can see all job posting in job posting page
+* Logged in user can apply for job
 
 ## 6. Feed
 * Logged in user can see connections' posting in feed
