@@ -12,8 +12,9 @@
 * index on email, unique: true
 * index on session_token, unique: true
 * has_many: connections
+* has_many: postings
 
-## Connection
+## Connections
 
 | Column name   | Data Type | details               |
 |---------------|-----------|-----------------------|
@@ -28,3 +29,17 @@
 * index on [user_id, connection_id], unique: true
 * belongs_to: user
 * belongs_to: connector
+
+## Postings
+
+| Column name | Data Type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| author_id   | bigint    | not null, indexed, foreign key |
+| body        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* author_id references users
+* index on author_id
+* belongs_to :author
