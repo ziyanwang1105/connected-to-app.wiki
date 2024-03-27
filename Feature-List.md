@@ -1,5 +1,7 @@
 # Feature List
 
+The ConnectedTo app is a LinkedIn clone that allows user to make professional connection with each other and make job posting for recruitment.
+
 ## 1. Hosting
 
 ## 2. New account creation, login, and guest/demo login
@@ -14,6 +16,7 @@
 * Logged in user can have and edit profile page
 * Logged in user can see others profile page
 * There is a connection button in other user profile page
+* Profile page contains user's headline, open to work status(, education, professional experience, and skillset if there is time)
 ## 5. Posting
 * Logged in user can create and edit regular posting
 * Logged in user can create and edit their job posting
