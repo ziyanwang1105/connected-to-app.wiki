@@ -5,6 +5,7 @@ Welcome to the full-stack-project-linkedin-clone wiki!
 [ConnectedTo Demo](https://www.linkedin.com/)
 
 * [[Feature List|Feature List]]
+* [[Schema|Schema]]
 * [[Sample State|Sample State]]
 * [[Frontend Routes|Frontend Routes]]
 * [[Backend Routes|Backend Routes]]
