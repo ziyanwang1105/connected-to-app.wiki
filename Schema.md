@@ -4,12 +4,12 @@
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
 | email           | string    | not null, indexed, unique |
-| passwordDigest | string    | not null, indexed, unique |
-| sessionToken   | string    | not null, indexed, unique |
+| password_digest | string    | not null, indexed, unique |
+| session_token   | string    | not null, indexed, unique |
 | heading         | string    | not null                  |
-| openToWork      | boolean   | not null                  |
-| createdAt      | datetime  | not null                  |
-| updatedAt      | datetime  | not null                  |
+| open_to_work      | boolean   | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 * index on email, unique: true
 * index on session_token, unique: true
@@ -21,10 +21,10 @@
 | Column name   | Data Type | details               |
 |---------------|-----------|-----------------------|
 | id            | bigint    | not null, primary key |
-| userId       | bigint    | not null, foreign key |
-| connectionId | bigint    | not null, foreign key |
-| createdAt    | datetime  | not null              |
-| updatedAt    | datetime  | not null              |
+| user_id       | bigint    | not null, foreign key |
+| connection_id | bigint    | not null, foreign key |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * user_id references users
 * connection_id references users
@@ -37,11 +37,11 @@
 | Column name | Data Type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
-| authorId    | bigint    | not null, indexed, foreign key |
+| author_id    | bigint    | not null, indexed, foreign key |
 | body       | string    | not null                       |
-| jobPosting | boolean   | not null                       |
-| createdAt  | datetime  | not null                       |
-| updatedAt  | datetime  | not null                       |
+| job_posting | boolean   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 * author_id references users
 * index on author_id
