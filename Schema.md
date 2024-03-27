@@ -37,8 +37,8 @@
 | Column name | Data Type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
-| authorId   | bigint    | not null, indexed, foreign key |
-| body        | string    | not null                       |
+| authorId    | bigint    | not null, indexed, foreign key |
+| body       | string    | not null                       |
 | jobPosting | boolean   | not null                       |
 | createdAt  | datetime  | not null                       |
 | updatedAt  | datetime  | not null                       |
@@ -47,3 +47,7 @@
 * index on author_id
 * belongs_to :author
 * job_posting indicate if the posting a job posting or not
+
+## Education
+
+## Professional Experience
