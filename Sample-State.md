@@ -10,11 +10,15 @@
     users:{
       22:{
         id: 22,
-        email: abc@gmail.com
+        email: abc@gmail.com,
+        heading: skilled software engineer looking for job,
+        openToWork: true
       },
       25:{
         id: 25,
-        email: def@gmail.com
+        email: def@gmail.com,
+        heading: recruiter from Google,
+        openToWork: false
       }
     },
     postings:{
