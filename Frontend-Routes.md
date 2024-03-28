@@ -24,4 +24,4 @@
 * /experience/new
   * ExperienceForm
 * /experience/:experienceId/edit
-  *ExperienceForm
+  * ExperienceForm
