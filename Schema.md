@@ -6,7 +6,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null, indexed, unique |
 | session_token   | string    | not null, indexed, unique |
-| heading         | string    | not null                  |
+| heading         | text    | not null                  |
 | open_to_work      | boolean   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -47,7 +47,7 @@
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
 | author_id    | bigint    | not null, indexed, foreign key |
-| body       | string    | not null                       |
+| body       | text    | not null                       |
 | job_posting | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -67,7 +67,7 @@
 | user_id     | bigint    | not null, indexed, foreign key |
 | school_name | string    | not null                       |
 | degree_name | string    | not null                       |
-| desecription| string    | not null                       |
+| desecription| text    | not null                       |
 | start_year  | datetime  | not null                       |
 | end_year    | datetime  | not null                       |
 | graduated   | boolean   | not null                       |
@@ -87,7 +87,7 @@
 | user_id      | bigint    | not null, indexed, foreign key |
 | company_name | string    | not null                       |
 | job_title    | string    | not null                       |
-| desecription | string    | not null                       |
+| desecription | text    | not null                       |
 | start_year   | datetime  | not null                       |
 | end_year     | datetime  | not null                       |
 | is_current   | boolean   | not null                       |
@@ -107,7 +107,7 @@
 | id           | bigint    | not null, primary key          |
 | post_id      | bigint    | not null, indexed, foreign key |
 | commenter_id | bigint    | not null, indexed, foreign key |
-| body         | string    | not null                       |
+| body         | text    | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
