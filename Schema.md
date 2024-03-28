@@ -15,7 +15,8 @@
 * index on session_token, unique: true
 * has_many: connections
 * has_many: postings
-
+* has_many: educations
+* has_many: professional_experiences
 ## Connections
 
 | Column name   | Data Type | details               |
@@ -50,4 +51,39 @@
 
 ## Education
 
+| Column name | Data Type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| user_id     | bigint    | not null, indexed, foreign key |
+| school_name | string    | not null                       |
+| degree_name | string    | not null                       |
+| start_year  | datetime  | not null                       |
+| end_year    | datetime  | not null                       |
+| graduated   | boolean   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* user_id references users
+* index on user_id
+* index on [school_name, degree_name], unique: true
+* belongs_to :user
+* graduated indicate if the user has graduated from current school and degree, if not the end_year can be null
 ## Professional Experience
+
+| Column name  | Data Type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | bigint    | not null, primary key          |
+| user_id      | bigint    | not null, indexed, foreign key |
+| company_name | string    | not null                       |
+| job_title    | string    | not null                       |
+| start_year   | datetime  | not null                       |
+| end_year     | datetime  | not null                       |
+| is_current   | boolean   | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* user_id references users
+* index on user_id
+* index on [company_name, job_title], unique: true
+* belongs_to :user
+* is_current indicate if the user is currently working in the company and job title, if not the end_year can be null
