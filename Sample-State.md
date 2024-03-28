@@ -41,6 +41,7 @@
         userId: 25,
         schoolName: UofT,
         degreeName: Bachelor of Science,
+        description: major in math and stats,
         startYear: 2017,
         endYear: 2021,
         graduated: true
@@ -52,6 +53,7 @@
         userId: 25,
         companyName: Google,
         jobTitle: software Engineer,
+        description: fullstack developer,
         startYear: 2021,
         endYear: null,
         isCurrent: false
