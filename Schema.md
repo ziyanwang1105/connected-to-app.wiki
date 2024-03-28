@@ -24,12 +24,17 @@
 | id            | bigint    | not null, primary key |
 | user_id       | bigint    | not null, foreign key |
 | connection_id | bigint    | not null, foreign key |
+| status        | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
 * user_id references users
 * connection_id references users
 * index on [user_id, connection_id], unique: true
+* status indicates the status of the connection, it can be [pending, rejected, connected]
+  * user create a connection with other user will create a connection data with pending status
+  * when other user accepts the connection the status will change it to connected
+  * when other user rejects the connection the status will change it to rejected
 * belongs_to: user
 * belongs_to: connector
 
