@@ -16,11 +16,11 @@
 * /postings/:postingId
   * PostingShow
 * /postings/:postingId/edit
-  *PostingForm
+  * PostingForm
 * /education/new
   * EducationForm
 * /education/:educationId/edit
-  *EducationForm
+  * EducationForm
 * /experience/new
   * ExperienceForm
 * /experience/:experienceId/edit
