@@ -34,6 +34,28 @@
         body: 'a job post',
         jobPosting: true
       }
+    },
+    education:{
+       1:{
+        id: 1,
+        userId: 25,
+        schoolName: UofT,
+        degreeName: Bachelor of Science,
+        startYear: 2017,
+        endYear: 2021,
+        graduated: true
+        }
+    },
+    professionalExperience:{
+      1:{
+        id: 1,
+        userId: 25,
+        companyName: Google,
+        jobTitle: software Engineer,
+        startYear: 2021,
+        endYear: null,
+        isCurrent: false
+        }
     }
   },
   ui:{
