@@ -62,6 +62,7 @@
 | user_id     | bigint    | not null, indexed, foreign key |
 | school_name | string    | not null                       |
 | degree_name | string    | not null                       |
+| desecription| string    | not null                       |
 | start_year  | datetime  | not null                       |
 | end_year    | datetime  | not null                       |
 | graduated   | boolean   | not null                       |
@@ -81,6 +82,7 @@
 | user_id      | bigint    | not null, indexed, foreign key |
 | company_name | string    | not null                       |
 | job_title    | string    | not null                       |
+| desecription | string    | not null                       |
 | start_year   | datetime  | not null                       |
 | end_year     | datetime  | not null                       |
 | is_current   | boolean   | not null                       |
