@@ -47,7 +47,7 @@
         graduated: true
         }
     },
-    professionalExperience:{
+    experience:{
       1:{
         id: 1,
         userId: 25,
@@ -58,6 +58,12 @@
         endYear: null,
         isCurrent: false
         }
+    },
+    comment:{
+
+    },
+    like:{
+
     }
   },
   ui:{
