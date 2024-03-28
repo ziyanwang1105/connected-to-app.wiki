@@ -17,6 +17,9 @@
 * has_many: postings
 * has_many: educations
 * has_many: professional_experiences
+* has_many: comments
+* has_many: likes
+
 ## Connections
 
 | Column name   | Data Type | details               |
@@ -53,6 +56,8 @@
 * index on author_id
 * belongs_to :author
 * job_posting indicate if the posting a job posting or not
+* has_many: comments
+* has_many: likes
 
 ## Education
 
@@ -94,3 +99,38 @@
 * index on [company_name, job_title], unique: true
 * belongs_to :user
 * is_current indicate if the user is currently working in the company and job title, if not the end_year can be null
+
+## Comment
+
+| Column name  | Data Type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | bigint    | not null, primary key          |
+| post_id      | bigint    | not null, indexed, foreign key |
+| commenter_id | bigint    | not null, indexed, foreign key |
+| body         | string    | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* post_id references posts
+* commenter_id references users
+* index on post_id
+* index on commenter_id
+* belongs_to post
+* belongs_to commenter
+
+## Like
+
+| Column name  | Data Type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | bigint    | not null, primary key          |
+| post_id      | bigint    | not null, indexed, foreign key |
+| liker_id     | bigint    | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* post_id references posts
+* liker_id references users
+* index on post_id
+* index on liker_id
+* belongs_to post
+* belongs_to liker
