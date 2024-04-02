@@ -13,6 +13,10 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+## profile
+* `POST /api/profiles`- add a profile
+* `PATCH /api/profiles/:id` - edit a profile
+
 ## posts
 * `GET /api/posts`- returns all posts
 * `GET /api/posts/:id` - returns post
