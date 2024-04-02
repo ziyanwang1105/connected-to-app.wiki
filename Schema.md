@@ -6,8 +6,6 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null, indexed, unique |
 | session_token   | string    | not null, indexed, unique |
-| heading         | text    | not null                  |
-| open_to_work      | boolean   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -19,6 +17,24 @@
 * has_many: professional_experiences
 * has_many: comments
 * has_many: likes
+* has_one: profile
+
+## Profile
+
+| Column name  | Data Type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | bigint    | not null, primary key          |
+| user_id      | bigint    | not null, indexed, foreign key |
+| last_name    | string    | not null                       |
+| first_name   | string    | not null                       |
+| heading      | text      | not null                       |
+| open_to_work | boolean   | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* user_id references users
+* belongs_to: user
+
 
 ## Connections
 
